@@ -1,0 +1,11 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no">
+<style>
+html,body{margin:0;height:100%;background:#0b0910;color:#eee;font:14px monospace;overflow:hidden;touch-action:none;user-select:none}
+canvas{width:100%;height:100%;image-rendering:pixelated}
+#ui{position:fixed;inset:0;display:none;flex-direction:column;align-items:center;justify-content:center;gap:10px;background:#140d1ee8;overflow:auto}
+.row{display:flex;gap:12px;perspective:700px;flex-wrap:wrap;justify-content:center}
+.card{width:110px;height:154px;border-radius:9px;background:#f4ecd8;color:#222;border:3px solid #c9a64a;box-shadow:4px 6px 0 #0008;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:40px;animation:flip .5s;transform:rotateY(0)}
+.card small{font-size:11px;text-align:center}.card:active{transform:rotateY(12deg) scale(1.05)}.r{color:#b3203a}
+@keyframes flip{from{transform:rotateY(180deg) translateY(30px)}}
+button{font:14px monospace;padding:8px 14px;background:#2b1f3d;color:#f2c14e;border:2px solid #f2c14e}
+</style><canvas id="c"></canvas><div id="ui"></div><script src="game.js"></script>

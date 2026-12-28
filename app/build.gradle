@@ -1,0 +1,7 @@
+plugins { id 'com.android.application' }
+android {
+  namespace 'com.fourkings.game'
+  compileSdk 34
+  defaultConfig { applicationId 'com.fourkings.game'; minSdk 24; targetSdk 34; versionCode 1; versionName '0.1.0' }
+  // debug build otomatis ditandatangani dengan debug keystore bawaan Android
+}
